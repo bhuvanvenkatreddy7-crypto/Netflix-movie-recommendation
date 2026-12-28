@@ -41,6 +41,5 @@ This project implements a movie recommendation system using the Netflix ratings 
 - Compare SVD with other recommendation algorithms.
 - Build an interactive recommendation application.
 
-# Dataset Link : 
-https://drive.google.com/drive/folders/19zlaeu9IqGN5GqOTDqz5K75tNX_-xm9N
+
 
