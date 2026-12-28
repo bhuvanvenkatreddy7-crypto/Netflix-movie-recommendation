@@ -11,7 +11,7 @@ This project implements a movie recommendation system using the Netflix ratings 
 - Matplotlib
 - Seaborn
 - Scikit-Surprise
-- Jupyter Notebook / Google Colab
+- Jupyter Notebook / Google Colab.
 
 # Project Workflow
 1. Loaded and explored Netflix ratings data.
