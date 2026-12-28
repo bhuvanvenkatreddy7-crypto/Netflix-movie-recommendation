@@ -33,7 +33,7 @@ This project implements a movie recommendation system using the Netflix ratings 
 2. Open `NETFLIX.ipynb` in Google Colab or Jupyter Notebook.
 3. Obtain the dataset separately and update the dataset file paths.
 4. Install the required libraries.
-5. Run the notebook cells in order.
+5. Run the notebook cells in order
 
 # Future Improvements
 - Improve model training and recommendation accuracy.
